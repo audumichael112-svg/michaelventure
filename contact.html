@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | MichaelVenture</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-area">
+        <div class="mv-logo">
+            <svg viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="46"
+                    fill="white" stroke="#0a3d1e" stroke-width="4"/>
+                <text x="50" y="63" text-anchor="middle"
+                    font-family="Arial" font-size="42"
+                    font-weight="900" fill="#0a3d1e">MV</text>
+            </svg>
+        </div>
+        <span>MichaelVenture</span>
+    </div>
+
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav class="navigation" id="mainNavigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+    </nav>
+</header>
+
+<main>
+    <section class="contact-section">
+        <div class="section-heading">
+            <p>LET'S WORK TOGETHER</p>
+            <h2>Contact MichaelVenture</h2>
+            <span>We are ready to assist you with digital services and business support.</span>
+        </div>
+
+        <div class="contact-box">
+            <div class="contact-item">
+                <h3>WhatsApp</h3>
+                <p>09162828702</p>
+                <a href="https://wa.me/2349162828702"
+                   target="_blank" rel="noopener noreferrer">
+                    Chat With Us
+                </a>
+            </div>
+
+            <div class="contact-item">
+                <h3>Email</h3>
+                <p>audumichael112@gmail.com</p>
+                <a href="mailto:audumichael112@gmail.com">
+                    Send Email
+                </a>
+            </div>
+
+            <div class="contact-item">
+                <h3>Business Location</h3>
+                <p>Kabba, Kogi State, Nigeria</p>
+                <p>(Mostly online)</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <img src="logo.png" alt="MichaelVenture Logo">
+    <h3>MichaelVenture</h3>
+    <p>Professional digital services & business support.</p>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 MichaelVenture. All rights reserved.
+    </p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("mainNavigation").classList.toggle("active");
+}
+</script>
+
+</body>
+</html>

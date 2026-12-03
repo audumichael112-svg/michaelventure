@@ -1,1 +1,189 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MichaelVenture | Digital Services & Business Support</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        html {
+            min-height: 100%;
+            background: #f1f7f3;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            position: relative;
+            isolation: isolate;
+            min-height: 100vh;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background-image: url("./logo.png");
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: min(85vw, 600px);
+            opacity: 0.16;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        body > header,
+        body > main,
+        body > footer {
+            position: relative;
+            z-index: 1;
+        }
+
+        .header,
+        .footer {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero {
+            background-color: transparent;
+            min-height: 75vh;
+            display: flex;
+            align-items: center;
+        }
+
+        @media (max-width: 600px) {
+            body::before {
+                background-size: 90vw auto;
+                opacity: 0.16;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo-area">
+
+            <div class="mv-logo">
+                <svg viewBox="0 0 100 100"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <circle cx="50" cy="50" r="46"
+                            fill="white"
+                            stroke="#0a3d1e"
+                            stroke-width="4"/>
+
+                    <text x="50" y="63"
+                          text-anchor="middle"
+                          font-family="Arial, sans-serif"
+                          font-size="42"
+                          font-weight="900"
+                          fill="#0a3d1e">MV</text>
+
+                    <text x="50" y="82"
+                          text-anchor="middle"
+                          font-family="Arial, sans-serif"
+                          font-size="7"
+                          font-weight="bold"
+                          fill="#111">MICHAELVENTURE</text>
+                </svg>
+            </div>
+
+            <span>MichaelVenture</span>
+
+        </div>
+
+        <button class="menu-toggle"
+                onclick="toggleMenu()"
+                aria-label="Toggle navigation menu">☰</button>
+
+        <nav class="navigation" id="mainNavigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html#about">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </nav>
+
+    </header>
+
+    <!-- HOMEPAGE -->
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="small-title">
+                    WELCOME TO MICHAELVENTURE
+                </p>
+
+                <h1>
+                    Professional Digital Services
+                    <span>& Business Support</span>
+                </h1>
+
+                <p class="hero-text">
+                    We provide reliable digital services, online registration,
+                    document processing, research support, website creation
+                    and practical business solutions.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="services.html" class="primary-btn">
+                        Explore Our Services
+                    </a>
+
+                    <a href="contact.html" class="secondary-btn">
+                        Contact Us
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <img src="logo.png" alt="MichaelVenture Logo">
+
+        <h3>MichaelVenture</h3>
+
+        <p>
+            Professional digital services & business support.
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html#about">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 MichaelVenture(MV). All rights reserved.
+        </p>
+
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById("mainNavigation");
+            menu.classList.toggle("active");
+        }
+    </script>
+
+</body>
+</html>
